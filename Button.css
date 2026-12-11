@@ -1,0 +1,16 @@
+
+.calculator-button {
+  min-height: 54px;
+  border: 1px solid #d5deea;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #172033;
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculator-button.equals {
+  background: #2563eb;
+  color: white;
+}

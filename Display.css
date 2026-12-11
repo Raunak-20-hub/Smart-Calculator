@@ -1,0 +1,22 @@
+
+.display {
+  min-height: 96px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #e9eef6;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.display-history {
+  min-height: 25px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.display-value {
+  min-height: 38px;
+  font-size: 30px;
+  font-weight: bold;
+}
